@@ -4859,7 +4859,8 @@
      "id": "アニメ　その２/bg/Gemini_Generated_Image_16tyfy16tyfy16ty",
      "name": "Gemini_Generated_Image_16tyfy16tyfy16ty",
      "file": "files/de5e479c3642c527.jpg",
-     "thumb": "files/57113f7bc76f7146.jpg"
+     "thumb": "files/57113f7bc76f7146.jpg",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/bg/Gemini_Generated_Image_18oidz18oidz18oi",
@@ -4883,13 +4884,15 @@
      "id": "アニメ　その２/bg/Gemini_Generated_Image_2k9mt12k9mt12k9m",
      "name": "Gemini_Generated_Image_2k9mt12k9mt12k9m",
      "file": "files/9db05943c3f69fb3.jpg",
-     "thumb": "files/5315538cb1f56b91.jpg"
+     "thumb": "files/5315538cb1f56b91.jpg",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/bg/Gemini_Generated_Image_3khamc3khamc3kha (1)",
      "name": "Gemini_Generated_Image_3khamc3khamc3kha (1)",
      "file": "files/f50c34de6e134a71.jpg",
-     "thumb": "files/6f22a9c0896dd441.jpg"
+     "thumb": "files/6f22a9c0896dd441.jpg",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/bg/Gemini_Generated_Image_dja8d2dja8d2dja8",
@@ -4919,25 +4922,29 @@
      "id": "アニメ　その２/bg/Gemini_Generated_Image_jux3fjux3fjux3fj",
      "name": "Gemini_Generated_Image_jux3fjux3fjux3fj",
      "file": "files/80993d7383329dff.jpg",
-     "thumb": "files/cb1f314a542dd6c8.jpg"
+     "thumb": "files/cb1f314a542dd6c8.jpg",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/bg/Gemini_Generated_Image_mmoy2immoy2immoy",
      "name": "Gemini_Generated_Image_mmoy2immoy2immoy",
      "file": "files/1f37045deb4b51f6.jpg",
-     "thumb": "files/838f1be2d59b7989.jpg"
+     "thumb": "files/838f1be2d59b7989.jpg",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/bg/Gemini_Generated_Image_o39dueo39dueo39d",
      "name": "Gemini_Generated_Image_o39dueo39dueo39d",
      "file": "files/c20d3e2b3a5f381e.jpg",
-     "thumb": "files/a4e56c1fb913098a.jpg"
+     "thumb": "files/a4e56c1fb913098a.jpg",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/bg/Gemini_Generated_Image_p0809lp0809lp080",
      "name": "Gemini_Generated_Image_p0809lp0809lp080",
      "file": "files/10789d1f1f81c993.jpg",
-     "thumb": "files/304e5000b9e9b84e.jpg"
+     "thumb": "files/304e5000b9e9b84e.jpg",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/bg/Gemini_Generated_Image_pdmcsqpdmcsqpdmc",
@@ -4967,7 +4974,8 @@
      "id": "アニメ　その２/bg/Gemini_Generated_Image_rgupv4rgupv4rgup",
      "name": "Gemini_Generated_Image_rgupv4rgupv4rgup",
      "file": "files/7106378d88bf49d5.jpg",
-     "thumb": "files/1318d7234af3e82c.jpg"
+     "thumb": "files/1318d7234af3e82c.jpg",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/bg/Gemini_Generated_Image_tupn88tupn88tupn",
@@ -4979,7 +4987,8 @@
      "id": "アニメ　その２/bg/からくりやしきのひろま",
      "name": "からくりやしきのひろま",
      "file": "files/490d3bf86d69f89c.jpg",
-     "thumb": "files/d18f7f1eb4f53a65.jpg"
+     "thumb": "files/d18f7f1eb4f53a65.jpg",
+     "hidden": true
     }
    ],
    "sets": [
