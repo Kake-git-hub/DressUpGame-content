@@ -2350,8 +2350,7 @@
        "w": 139,
        "h": 72
       }
-     },
-     "set": "アニメ　その２/セット/チアガール"
+     }
     },
     {
      "id": "アニメ　その２/くつ/ひまわりサンダル",
@@ -2622,7 +2621,8 @@
        "h": 562
       }
      },
-     "thumb": "files/16d3fc9040890b78.webp"
+     "thumb": "files/16d3fc9040890b78.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ソックス/しろいハイソックス",
@@ -2639,8 +2639,7 @@
        "h": 474
       }
      },
-     "thumb": "files/266d8ef8000d3813.webp",
-     "set": "アニメ　その２/セット/チアガール"
+     "thumb": "files/266d8ef8000d3813.webp"
     },
     {
      "id": "アニメ　その２/ソックス/ほしのニーソ",
@@ -2677,34 +2676,6 @@
      },
      "thumb": "files/13eca631505359fa.webp",
      "layer": 8,
-     "hide": {
-      "file": "files/6fd41c65cc0fbf23.webp",
-      "canvasW": 1024,
-      "canvasH": 1024,
-      "box": {
-       "x": 285,
-       "y": 487,
-       "w": 455,
-       "h": 73
-      }
-     }
-    },
-    {
-     "id": "アニメ　その２/てぶくろ/しろいレースのてぶくろ",
-     "name": "しろいレースのてぶくろ",
-     "category": "てぶくろ",
-     "image": {
-      "file": "files/dd209f63ce5861c9.webp",
-      "canvasW": 1228,
-      "canvasH": 1228,
-      "box": {
-       "x": 388,
-       "y": 422,
-       "w": 454,
-       "h": 241
-      }
-     },
-     "thumb": "files/ffac358d9386f41d.webp",
      "hide": {
       "file": "files/6fd41c65cc0fbf23.webp",
       "canvasW": 1024,
@@ -2782,6 +2753,7 @@
       }
      },
      "thumb": "files/b396e4a56fb438d7.webp",
+     "hidden": true,
      "set": "アニメ　その２/セット/シンデレラセット"
     },
     {
@@ -2799,7 +2771,8 @@
        "h": 284
       }
      },
-     "thumb": "files/02c11e635908f9d6.webp"
+     "thumb": "files/02c11e635908f9d6.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/2みーちゃん顔",
@@ -2816,7 +2789,8 @@
        "h": 303
       }
      },
-     "thumb": "files/ed26fb10b2796e32.webp"
+     "thumb": "files/ed26fb10b2796e32.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/3れいちゃん顔",
@@ -2833,7 +2807,8 @@
        "h": 291
       }
      },
-     "thumb": "files/fdfb164e9712a4a4.webp"
+     "thumb": "files/fdfb164e9712a4a4.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/くるくるブロンドと大きな赤リボンのハツラツフェイス",
@@ -2851,7 +2826,7 @@
       }
      },
      "thumb": "files/a663ca16f40435f1.webp",
-     "set": "アニメ　その２/セット/チアガール"
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/茶色の顔",
@@ -2868,7 +2843,8 @@
        "h": 246
       }
      },
-     "thumb": "files/94e320680803de2c.webp"
+     "thumb": "files/94e320680803de2c.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/ぴんくのロングヘア",
@@ -2885,7 +2861,8 @@
        "h": 234
       }
      },
-     "thumb": "files/816ff402bfad143b.webp"
+     "thumb": "files/816ff402bfad143b.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/みどりのロングヘア",
@@ -2902,7 +2879,8 @@
        "h": 274
       }
      },
-     "thumb": "files/79324040b2c37b65.webp"
+     "thumb": "files/79324040b2c37b65.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/アナ顔",
@@ -2919,7 +2897,8 @@
        "h": 279
       }
      },
-     "thumb": "files/99566b14457a5ed4.webp"
+     "thumb": "files/99566b14457a5ed4.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/アリエル顔",
@@ -2936,7 +2915,8 @@
        "h": 339
       }
      },
-     "thumb": "files/7945b8b404b9af36.webp"
+     "thumb": "files/7945b8b404b9af36.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/エルサ顔",
@@ -2953,7 +2933,8 @@
        "h": 531
       }
      },
-     "thumb": "files/88dade8a51f6f1f9.webp"
+     "thumb": "files/88dade8a51f6f1f9.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/ショートヘア",
@@ -2970,7 +2951,8 @@
        "h": 178
       }
      },
-     "thumb": "files/15db6cbe8eb67f6d.webp"
+     "thumb": "files/15db6cbe8eb67f6d.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/アクセサリー/おおきなピンクリボン",
@@ -3193,7 +3175,8 @@
        "h": 82
       }
      },
-     "thumb": "files/570c3bc93b07ae86.webp"
+     "thumb": "files/570c3bc93b07ae86.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/くつ/きいろいながぐつ",
@@ -3260,7 +3243,8 @@
        "w": 124,
        "h": 71
       }
-     }
+     },
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ボトムス/ジーパン",
@@ -3277,7 +3261,8 @@
        "h": 501
       }
      },
-     "thumb": "files/4cc0aadf9aff8577.webp"
+     "thumb": "files/4cc0aadf9aff8577.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ボトムス/スクラブズボン",
@@ -3294,7 +3279,8 @@
        "h": 536
       }
      },
-     "thumb": "files/413994161cf9e931.webp"
+     "thumb": "files/413994161cf9e931.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ボトムス/赤いチェックのスカート",
@@ -3311,7 +3297,8 @@
        "h": 194
       }
      },
-     "thumb": "files/25e05e8300302602.webp"
+     "thumb": "files/25e05e8300302602.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/アナ",
@@ -3328,7 +3315,8 @@
        "h": 739
       }
      },
-     "thumb": "files/d5e84d8533fbb13e.webp"
+     "thumb": "files/d5e84d8533fbb13e.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/ロイヤルブルーと黒のベルベット刺繍ロングドレス",
@@ -3345,7 +3333,8 @@
        "h": 686
       }
      },
-     "thumb": "files/df4bd22c716cd4c1.webp"
+     "thumb": "files/df4bd22c716cd4c1.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/アリエル",
@@ -3362,7 +3351,8 @@
        "h": 703
       }
      },
-     "thumb": "files/a850957637330068.webp"
+     "thumb": "files/a850957637330068.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/白いパフスリーブのサーモンピンクの舞踏会ドレス",
@@ -3379,7 +3369,8 @@
        "h": 614
       }
      },
-     "thumb": "files/aa0f8e4b2a2fa110.webp"
+     "thumb": "files/aa0f8e4b2a2fa110.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/エルサ",
@@ -3396,7 +3387,8 @@
        "h": 737
       }
      },
-     "thumb": "files/c822e1a2f93c069f.webp"
+     "thumb": "files/c822e1a2f93c069f.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/スパークルアイスブルーの雪の結晶ロングドレス（マン",
@@ -3413,7 +3405,8 @@
        "h": 709
       }
      },
-     "thumb": "files/a6b2c6df4b1f2833.webp"
+     "thumb": "files/a6b2c6df4b1f2833.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/ベル",
@@ -3430,7 +3423,8 @@
        "h": 698
       }
      },
-     "thumb": "files/5f4d33ef61793de2.webp"
+     "thumb": "files/5f4d33ef61793de2.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/煌めくゴールドのオフショルダーフリルドレス",
@@ -3447,7 +3441,8 @@
        "h": 678
       }
      },
-     "thumb": "files/fa353dd4a3f53373.webp"
+     "thumb": "files/fa353dd4a3f53373.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/シンデレラ",
@@ -3464,7 +3459,8 @@
        "h": 764
       }
      },
-     "thumb": "files/085fb11e2676c08d.webp"
+     "thumb": "files/085fb11e2676c08d.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/スカイブルーの光沢とレース飾りのプリンセスドレス",
@@ -3482,6 +3478,7 @@
       }
      },
      "thumb": "files/b3d5bf06fbcc2bda.webp",
+     "hidden": true,
      "set": "アニメ　その２/セット/シンデレラセット"
     },
     {
@@ -3499,7 +3496,8 @@
        "h": 477
       }
      },
-     "thumb": "files/98d4f5d6eb79f76f.webp"
+     "thumb": "files/98d4f5d6eb79f76f.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/トップス/もこもこパーカー-2",
@@ -3516,7 +3514,8 @@
        "h": 358
       }
      },
-     "thumb": "files/bb21776ee6fa7679.webp"
+     "thumb": "files/bb21776ee6fa7679.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/トップス/カーディガン",
@@ -3533,7 +3532,8 @@
        "h": 332
       }
      },
-     "thumb": "files/005ef14ccd52f81c.webp"
+     "thumb": "files/005ef14ccd52f81c.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/トップス/セーター",
@@ -3550,7 +3550,8 @@
        "h": 372
       }
      },
-     "thumb": "files/3e454eb1990ee004.webp"
+     "thumb": "files/3e454eb1990ee004.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/トップス/ナース服",
@@ -3567,7 +3568,8 @@
        "h": 592
       }
      },
-     "thumb": "files/cecd1c83848948c2.webp"
+     "thumb": "files/cecd1c83848948c2.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/トップス/園児ブラウス",
@@ -3584,7 +3586,8 @@
        "h": 288
       }
      },
-     "thumb": "files/c520d14255d7f61d.webp"
+     "thumb": "files/c520d14255d7f61d.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/トップス/園児制服上",
@@ -3601,7 +3604,8 @@
        "h": 377
       }
      },
-     "thumb": "files/6e6aa43db36a94ad.webp"
+     "thumb": "files/6e6aa43db36a94ad.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/シンデレラ顔",
@@ -3618,7 +3622,8 @@
        "h": 179
       }
      },
-     "thumb": "files/364320842e159104.webp"
+     "thumb": "files/364320842e159104.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/アクセサリー/しろくまのぬいぐるみ",
@@ -3652,8 +3657,7 @@
        "h": 206
       }
      },
-     "thumb": "files/7a03adcf0a7d8084.webp",
-     "set": "アニメ　その２/セット/チアガール"
+     "thumb": "files/7a03adcf0a7d8084.webp"
     },
     {
      "id": "アニメ　その２/トップス/Vネック・チアトップス（CHEERロゴ入り）",
@@ -3671,8 +3675,7 @@
       }
      },
      "thumb": "files/c9021ecd39868fc2.webp",
-     "layer": 5,
-     "set": "アニメ　その２/セット/チアガール"
+     "layer": 5
     },
     {
      "id": "アニメ　その２/ドレス/ラプンツェル",
@@ -3689,7 +3692,8 @@
        "h": 726
       }
      },
-     "thumb": "files/7c707b26af3dabf8.webp"
+     "thumb": "files/7c707b26af3dabf8.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/太陽の輝きと編み上げのラベンダーロングドレス",
@@ -3706,7 +3710,8 @@
        "h": 713
       }
      },
-     "thumb": "files/0ca1e0ff515aedc0.webp"
+     "thumb": "files/0ca1e0ff515aedc0.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/プリンセスドレス",
@@ -3775,7 +3780,8 @@
        "h": 259
       }
      },
-     "thumb": "files/7350ef44c465c7c1.webp"
+     "thumb": "files/7350ef44c465c7c1.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ヘアスタイル/ふんわりアップ",
@@ -3840,7 +3846,8 @@
        "h": 166
       }
      },
-     "thumb": "files/ecf7bb56dcfbb19c.webp"
+     "thumb": "files/ecf7bb56dcfbb19c.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/アクセサリー/ハートのステッキ",
@@ -3876,7 +3883,8 @@
        "h": 391
       }
      },
-     "thumb": "files/71cb530d701de566.webp"
+     "thumb": "files/71cb530d701de566.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/きらきらステージドレス",
@@ -3910,7 +3918,8 @@
        "h": 700
       }
      },
-     "thumb": "files/ac2acf58a4661767.webp"
+     "thumb": "files/ac2acf58a4661767.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ソックス/しましまタイツ",
@@ -3944,7 +3953,8 @@
        "h": 97
       }
      },
-     "thumb": "files/abd053c1b44c9015.webp"
+     "thumb": "files/abd053c1b44c9015.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/アクセサリー/ゴールデン・チアポンポン",
@@ -3962,8 +3972,7 @@
       }
      },
      "thumb": "files/f348286202620d07.webp",
-     "layer": 12,
-     "set": "アニメ　その２/セット/チアガール"
+     "layer": 12
     },
     {
      "id": "アニメ　その２/ヘアスタイル/くろかみボブ",
@@ -4014,7 +4023,8 @@
        "h": 988
       }
      },
-     "thumb": "files/8da393b4acc702aa.webp"
+     "thumb": "files/8da393b4acc702aa.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/アクセサリー/猫手袋",
@@ -4031,7 +4041,8 @@
        "h": 1024
       }
      },
-     "thumb": "files/9d6ce18e7ca32ad7.webp"
+     "thumb": "files/9d6ce18e7ca32ad7.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/ゴスロリ",
@@ -4048,7 +4059,8 @@
        "h": 608
       }
      },
-     "thumb": "files/bc1e51f1b69ad602.webp"
+     "thumb": "files/bc1e51f1b69ad602.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/はねのてんしドレス",
@@ -4083,24 +4095,8 @@
        "h": 693
       }
      },
-     "thumb": "files/8eb32a8ec5559feb.webp"
-    },
-    {
-     "id": "アニメ　その２/ドレス/ハートリボンドレス",
-     "name": "ハートリボンドレス",
-     "category": "ドレス",
-     "image": {
-      "file": "files/6d6c8a5215f8276b.webp",
-      "canvasW": 1228,
-      "canvasH": 1228,
-      "box": {
-       "x": 403,
-       "y": 289,
-       "w": 425,
-       "h": 440
-      }
-     },
-     "thumb": "files/b9665e57971aadd4.webp"
+     "thumb": "files/8eb32a8ec5559feb.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ドレス/チャイナドレス",
@@ -4185,24 +4181,8 @@
        "h": 718
       }
      },
-     "thumb": "files/c6ed3f0baad0796c.webp"
-    },
-    {
-     "id": "アニメ　その２/かお/クールなおとなフェイス",
-     "name": "クールなおとなフェイス",
-     "category": "かお",
-     "image": {
-      "file": "files/443859c0b52d826c.webp",
-      "canvasW": 1228,
-      "canvasH": 1228,
-      "box": {
-       "x": 540,
-       "y": 104,
-       "w": 148,
-       "h": 183
-      }
-     },
-     "thumb": "files/4ec6e2fe355cd3c3.webp"
+     "thumb": "files/c6ed3f0baad0796c.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/くつ/あかいリボンのパンプス",
@@ -4241,7 +4221,8 @@
        "w": 106,
        "h": 38
       }
-     }
+     },
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ヘアスタイル/ちゃいろのロング",
@@ -4476,7 +4457,8 @@
        "h": 40
       }
      },
-     "thumb": "files/f6e0e7c57f8a87d5.webp"
+     "thumb": "files/f6e0e7c57f8a87d5.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ヘアスタイル/ふたつおだんご",
@@ -4506,35 +4488,6 @@
       }
      },
      "backThumb": "files/99fd1472e51ef49d.webp"
-    },
-    {
-     "id": "アニメ　その２/てぶくろ/ひじまでてぶくろ",
-     "name": "ひじまでてぶくろ",
-     "category": "てぶくろ",
-     "image": {
-      "file": "files/269c1f2459c68d58.webp",
-      "canvasW": 1228,
-      "canvasH": 1228,
-      "box": {
-       "x": 387,
-       "y": 398,
-       "w": 455,
-       "h": 265
-      }
-     },
-     "thumb": "files/9a7bccf34fd4fdae.webp",
-     "layer": 5,
-     "hide": {
-      "file": "files/6fd41c65cc0fbf23.webp",
-      "canvasW": 1024,
-      "canvasH": 1024,
-      "box": {
-       "x": 285,
-       "y": 487,
-       "w": 455,
-       "h": 73
-      }
-     }
     },
     {
      "id": "アニメ　その２/てぶくろ/こあくまてぶくろ",
@@ -4684,7 +4637,8 @@
        "h": 146
       }
      },
-     "thumb": "files/71ee303822f0d025.webp"
+     "thumb": "files/71ee303822f0d025.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/トップス/かいがらビキニ",
@@ -4754,7 +4708,8 @@
        "h": 263
       }
      },
-     "thumb": "files/7e782279a94384d5.webp"
+     "thumb": "files/7e782279a94384d5.webp",
+     "hidden": true
     },
     {
      "id": "アニメ　その２/ぼうし/さくらはちまき",
@@ -5051,10 +5006,6 @@
     {
      "id": "アニメ　その２/セット/かわいいくノいちセット",
      "name": "かわいいくノいちセット"
-    },
-    {
-     "id": "アニメ　その２/セット/チアガール",
-     "name": "チアガール"
     }
    ],
    "setsOrder": 11
