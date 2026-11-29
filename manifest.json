@@ -5565,6 +5565,148 @@
       }
      },
      "thumb": "files/f8c0d14da90b9eae.webp"
+    },
+    {
+     "id": "おとこのこ/トップス/あいいろはおり",
+     "name": "あいいろはおり",
+     "category": "トップス",
+     "image": {
+      "file": "files/25554a7c07fba6b2.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 379,
+       "y": 270,
+       "w": 472,
+       "h": 476
+      }
+     },
+     "thumb": "files/700a6a707dec70bb.webp",
+     "set": "おとこのこ/セット/さむらいセット"
+    },
+    {
+     "id": "おとこのこ/ボトムス/はかまズボン",
+     "name": "はかまズボン",
+     "category": "ボトムス",
+     "image": {
+      "file": "files/bb9cc6f1f6229e9a.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 375,
+       "y": 475,
+       "w": 479,
+       "h": 563
+      }
+     },
+     "thumb": "files/cbc251d66e3cf944.webp",
+     "set": "おとこのこ/セット/さむらいセット"
+    },
+    {
+     "id": "おとこのこ/くつ/あかおぞうり",
+     "name": "あかおぞうり",
+     "category": "くつ",
+     "image": {
+      "file": "files/106282d8a07590e4.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 543,
+       "y": 1030,
+       "w": 144,
+       "h": 92
+      }
+     },
+     "thumb": "files/c3fe47241140386b.webp",
+     "hide": {
+      "file": "files/065050e56f16a91c.webp",
+      "canvasW": 1024,
+      "canvasH": 1024,
+      "box": {
+       "x": 443,
+       "y": 933,
+       "w": 140,
+       "h": 51
+      }
+     },
+     "under": {
+      "file": "files/5cb30398bb0c9000.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 549,
+       "y": 1035,
+       "w": 132,
+       "h": 68
+      }
+     },
+     "set": "おとこのこ/セット/さむらいセット"
+    },
+    {
+     "id": "おとこのこ/ぼうし/さむらいはちまき",
+     "name": "さむらいはちまき",
+     "category": "ぼうし",
+     "image": {
+      "file": "files/05afa2eb8d84ab55.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 549,
+       "y": 133,
+       "w": 342,
+       "h": 248
+      }
+     },
+     "thumb": "files/94410d406f1fb2c0.webp",
+     "set": "おとこのこ/セット/さむらいセット"
+    },
+    {
+     "id": "おとこのこ/アクセサリー/おもちゃのかたな",
+     "name": "おもちゃのかたな",
+     "category": "アクセサリー",
+     "image": {
+      "file": "files/6e0284f2f37b4978.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 390,
+       "y": 392,
+       "w": 460,
+       "h": 496
+      }
+     },
+     "thumb": "files/344071f3029392f4.webp",
+     "set": "おとこのこ/セット/さむらいセット"
+    },
+    {
+     "id": "おとこのこ/ヘアスタイル/ちょんまげポニー",
+     "name": "ちょんまげポニー",
+     "category": "ヘアスタイル",
+     "image": {
+      "file": "files/737f644afc17fcad.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 526,
+       "y": 39,
+       "w": 178,
+       "h": 241
+      }
+     },
+     "thumb": "files/1edc054405dd92c2.webp",
+     "back": {
+      "file": "files/836d293dc0cb12be.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 524,
+       "y": 39,
+       "w": 183,
+       "h": 287
+      }
+     },
+     "backThumb": "files/333981fd8ca2df68.webp",
+     "set": "おとこのこ/セット/さむらいセット"
     }
    ],
    "backgrounds": [
@@ -5579,6 +5721,10 @@
     {
      "id": "おとこのこ/セット/はくばのおうじさま",
      "name": "はくばのおうじさま"
+    },
+    {
+     "id": "おとこのこ/セット/さむらいセット",
+     "name": "さむらいセット"
     }
    ]
   }
