@@ -5037,7 +5037,7 @@
      "id": "アクセサリー",
      "label": "アクセサリー",
      "layer": 11,
-     "menuOrder": 10,
+     "menuOrder": 7,
      "overlap": true,
      "movable": false
     },
@@ -5045,7 +5045,7 @@
      "id": "ぼうし",
      "label": "ぼうし",
      "layer": 11,
-     "menuOrder": 9,
+     "menuOrder": 6,
      "overlap": false,
      "movable": false
     },
@@ -5053,7 +5053,7 @@
      "id": "てぶくろ",
      "label": "てぶくろ",
      "layer": 1,
-     "menuOrder": 3,
+     "menuOrder": 9,
      "overlap": false,
      "movable": false
     },
@@ -5061,7 +5061,7 @@
      "id": "ソックス",
      "label": "ソックス",
      "layer": 1,
-     "menuOrder": 3,
+     "menuOrder": 4,
      "overlap": false,
      "movable": false
     },
@@ -5069,7 +5069,7 @@
      "id": "インナー",
      "label": "インナー",
      "layer": 2,
-     "menuOrder": 4,
+     "menuOrder": 10,
      "overlap": false,
      "movable": false
     },
@@ -5077,7 +5077,7 @@
      "id": "くつ",
      "label": "くつ",
      "layer": 2,
-     "menuOrder": 7,
+     "menuOrder": 5,
      "overlap": false,
      "movable": false
     },
@@ -5085,7 +5085,7 @@
      "id": "ボトムス",
      "label": "ボトムス",
      "layer": 3,
-     "menuOrder": 6,
+     "menuOrder": 3,
      "overlap": false,
      "movable": false
     },
@@ -5093,7 +5093,7 @@
      "id": "ドレス",
      "label": "ドレス",
      "layer": 4,
-     "menuOrder": 2,
+     "menuOrder": 8,
      "overlap": false,
      "movable": false
     },
@@ -5101,7 +5101,7 @@
      "id": "トップス",
      "label": "トップス",
      "layer": 4,
-     "menuOrder": 5,
+     "menuOrder": 2,
      "overlap": false,
      "movable": false
     },
@@ -5109,7 +5109,7 @@
      "id": "ヘアスタイル",
      "label": "ヘアスタイル",
      "layer": 11,
-     "menuOrder": 11,
+     "menuOrder": 1,
      "overlap": false,
      "movable": false
     }
@@ -5726,7 +5726,8 @@
      "id": "おとこのこ/セット/さむらいセット",
      "name": "さむらいセット"
     }
-   ]
+   ],
+   "setsOrder": 11
   }
  ],
  "backgrounds": []
