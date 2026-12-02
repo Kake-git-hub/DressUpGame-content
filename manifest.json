@@ -4097,14 +4097,14 @@
      "name": "チャイナドレス",
      "category": "ドレス",
      "image": {
-      "file": "files/8452a4b3e9da6732.webp",
+      "file": "files/4ac6d3b4a27f9f92.webp",
       "canvasW": 1024,
       "canvasH": 1024,
       "box": {
-       "x": 0,
-       "y": 0,
-       "w": 1024,
-       "h": 1024
+       "x": 34,
+       "y": 24,
+       "w": 954,
+       "h": 954
       }
      },
      "thumb": "files/0619545867aae9f8.webp"
