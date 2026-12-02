@@ -5768,6 +5768,107 @@
      },
      "backThumb": "files/333981fd8ca2df68.webp",
      "set": "おとこのこ/セット/さむらいセット"
+    },
+    {
+     "id": "おとこのこ/かお/くろかぶとマスク",
+     "name": "くろかぶとマスク",
+     "category": "かお",
+     "image": {
+      "file": "files/b9f78ccfaec7dc28.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 529,
+       "y": 108,
+       "w": 171,
+       "h": 183
+      }
+     },
+     "thumb": "files/bb71197f93a0fc23.webp",
+     "set": "おとこのこ/セット/ナイトメアきしセット"
+    },
+    {
+     "id": "おとこのこ/ボトムス/てっこうタセット",
+     "name": "てっこうタセット",
+     "category": "ボトムス",
+     "image": {
+      "file": "files/cbc5e8ba88a040f9.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 470,
+       "y": 506,
+       "w": 289,
+       "h": 535
+      }
+     },
+     "thumb": "files/7339a1e5d89c7b42.webp",
+     "set": "おとこのこ/セット/ナイトメアきしセット"
+    },
+    {
+     "id": "おとこのこ/くつ/よろいグリーヴ",
+     "name": "よろいグリーヴ",
+     "category": "くつ",
+     "image": {
+      "file": "files/866176dfbe98e7b2.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 536,
+       "y": 842,
+       "w": 157,
+       "h": 278
+      }
+     },
+     "thumb": "files/fbe4c41c489b23dc.webp",
+     "hide": {
+      "file": "files/a033654dbac998b7.webp",
+      "canvasW": 1024,
+      "canvasH": 1024,
+      "box": {
+       "x": 443,
+       "y": 933,
+       "w": 140,
+       "h": 73
+      }
+     },
+     "set": "おとこのこ/セット/ナイトメアきしセット"
+    },
+    {
+     "id": "おとこのこ/トップス/よろいプレート",
+     "name": "よろいプレート",
+     "category": "トップス",
+     "image": {
+      "file": "files/c10ed4cdc5bd63a8.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 407,
+       "y": 246,
+       "w": 394,
+       "h": 625
+      }
+     },
+     "thumb": "files/054272404ec5e4ad.webp",
+     "set": "おとこのこ/セット/ナイトメアきしセット"
+    },
+    {
+     "id": "おとこのこ/アクセサリー/いばらのたいけん",
+     "name": "いばらのたいけん",
+     "category": "アクセサリー",
+     "image": {
+      "file": "files/4e9aa77411ce6d5f.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 692,
+       "y": 126,
+       "w": 267,
+       "h": 965
+      }
+     },
+     "thumb": "files/5b7891582c06a7cf.webp",
+     "set": "おとこのこ/セット/ナイトメアきしセット"
     }
    ],
    "backgrounds": [
@@ -5786,6 +5887,13 @@
     {
      "id": "おとこのこ/セット/さむらいセット",
      "name": "さむらいセット"
+    },
+    {
+     "id": "おとこのこ/セット/ナイトメアきしセット",
+     "name": "ナイトメアきしセット",
+     "layers": {
+      "おとこのこ/アクセサリー/いばらのたいけん": 2
+     }
     }
    ],
    "setsOrder": 11
