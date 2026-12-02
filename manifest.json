@@ -5774,18 +5774,17 @@
      "name": "くろかぶとマスク",
      "category": "かお",
      "image": {
-      "file": "files/b9f78ccfaec7dc28.webp",
+      "file": "files/6af721770f52b563.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 529,
-       "y": 108,
-       "w": 171,
-       "h": 183
+       "x": 544,
+       "y": 111,
+       "w": 141,
+       "h": 178
       }
      },
-     "thumb": "files/bb71197f93a0fc23.webp",
-     "set": "おとこのこ/セット/ナイトメアきしセット"
+     "thumb": "files/b4c83be3481f9948.webp"
     },
     {
      "id": "おとこのこ/ボトムス/てっこうタセット",
@@ -5857,17 +5856,35 @@
      "name": "いばらのたいけん",
      "category": "アクセサリー",
      "image": {
-      "file": "files/4e9aa77411ce6d5f.webp",
+      "file": "files/db447bf4fac03a0b.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 692,
-       "y": 126,
-       "w": 267,
-       "h": 965
+       "x": 252,
+       "y": 110,
+       "w": 835,
+       "h": 716
       }
      },
      "thumb": "files/5b7891582c06a7cf.webp",
+     "set": "おとこのこ/セット/ナイトメアきしセット"
+    },
+    {
+     "id": "おとこのこ/ぼうし/ナイトメアかぶと",
+     "name": "ナイトメアかぶと",
+     "category": "かお",
+     "image": {
+      "file": "files/3c942f16cbf5e986.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 494,
+       "y": 33,
+       "w": 243,
+       "h": 305
+      }
+     },
+     "thumb": "files/854c36b303ce3e47.webp",
      "set": "おとこのこ/セット/ナイトメアきしセット"
     }
    ],
