@@ -2738,6 +2738,24 @@
      ]
     },
     {
+     "id": "アニメ　その２/かお/きらきらおめめ-2",
+     "name": "ぱっちりおめめ",
+     "category": "かお",
+     "image": {
+      "file": "files/116b4661e9990990.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 542,
+       "y": 121,
+       "w": 145,
+       "h": 155
+      }
+     },
+     "thumb": "files/64604948d975270b.webp",
+     "set": "アニメ　その２/セット/シンデレラセット"
+    },
+    {
      "id": "アニメ　その２/かお/きらきらにっこり",
      "name": "きらきらにっこり",
      "category": "かお",
@@ -2753,8 +2771,7 @@
       }
      },
      "thumb": "files/b396e4a56fb438d7.webp",
-     "hidden": true,
-     "set": "アニメ　その２/セット/シンデレラセット"
+     "hidden": true
     },
     {
      "id": "アニメ　その２/かお/1ひーちゃん顔",
@@ -2934,24 +2951,6 @@
       }
      },
      "thumb": "files/88dade8a51f6f1f9.webp",
-     "hidden": true
-    },
-    {
-     "id": "アニメ　その２/かお/ショートヘア",
-     "name": "ショートヘア",
-     "category": "かお",
-     "image": {
-      "file": "files/0577383eb514bc8a.webp",
-      "canvasW": 495,
-      "canvasH": 1024,
-      "box": {
-       "x": 162,
-       "y": 9,
-       "w": 176,
-       "h": 178
-      }
-     },
-     "thumb": "files/15db6cbe8eb67f6d.webp",
      "hidden": true
     },
     {
@@ -3603,21 +3602,21 @@
      "hidden": true
     },
     {
-     "id": "アニメ　その２/かお/シンデレラ顔",
-     "name": "シンデレラ顔",
+     "id": "アニメ　その２/かお/ショートヘア",
+     "name": "ショートヘア",
      "category": "かお",
      "image": {
-      "file": "files/fec88b581ad4493e.webp",
-      "canvasW": 1024,
+      "file": "files/0577383eb514bc8a.webp",
+      "canvasW": 495,
       "canvasH": 1024,
       "box": {
-       "x": 455,
-       "y": 4,
-       "w": 117,
-       "h": 179
+       "x": 162,
+       "y": 9,
+       "w": 176,
+       "h": 178
       }
      },
-     "thumb": "files/364320842e159104.webp",
+     "thumb": "files/15db6cbe8eb67f6d.webp",
      "hidden": true
     },
     {
@@ -3760,21 +3759,21 @@
      "thumb": "files/52c955f81870803a.webp"
     },
     {
-     "id": "アニメ　その２/かお/ベル顔",
-     "name": "ベル顔",
+     "id": "アニメ　その２/かお/シンデレラ顔",
+     "name": "シンデレラ顔",
      "category": "かお",
      "image": {
-      "file": "files/4cb2ae18dc221cc3.webp",
+      "file": "files/fec88b581ad4493e.webp",
       "canvasW": 1024,
       "canvasH": 1024,
       "box": {
-       "x": 429,
-       "y": 15,
-       "w": 168,
-       "h": 259
+       "x": 455,
+       "y": 4,
+       "w": 117,
+       "h": 179
       }
      },
-     "thumb": "files/7350ef44c465c7c1.webp",
+     "thumb": "files/364320842e159104.webp",
      "hidden": true
     },
     {
@@ -4003,21 +4002,21 @@
      ]
     },
     {
-     "id": "アニメ　その２/かお/ラプンツェル顔",
-     "name": "ラプンツェル顔",
+     "id": "アニメ　その２/かお/ベル顔",
+     "name": "ベル顔",
      "category": "かお",
      "image": {
-      "file": "files/e139f1c6ab70244c.webp",
+      "file": "files/4cb2ae18dc221cc3.webp",
       "canvasW": 1024,
       "canvasH": 1024,
       "box": {
-       "x": 101,
-       "y": 17,
-       "w": 821,
-       "h": 988
+       "x": 429,
+       "y": 15,
+       "w": 168,
+       "h": 259
       }
      },
-     "thumb": "files/8da393b4acc702aa.webp",
+     "thumb": "files/7350ef44c465c7c1.webp",
      "hidden": true
     },
     {
@@ -4846,6 +4845,24 @@
      },
      "thumb": "files/beb4338ea311d9d2.webp",
      "set": "アニメ　その２/セット/かわいいくノいちセット"
+    },
+    {
+     "id": "アニメ　その２/かお/ラプンツェル顔",
+     "name": "ラプンツェル顔",
+     "category": "かお",
+     "image": {
+      "file": "files/e139f1c6ab70244c.webp",
+      "canvasW": 1024,
+      "canvasH": 1024,
+      "box": {
+       "x": 101,
+       "y": 17,
+       "w": 821,
+       "h": 988
+      }
+     },
+     "thumb": "files/8da393b4acc702aa.webp",
+     "hidden": true
     }
    ],
    "backgrounds": [
@@ -4983,24 +5000,6 @@
      "file": "files/490d3bf86d69f89c.jpg",
      "thumb": "files/d18f7f1eb4f53a65.jpg",
      "hidden": true
-    },
-    {
-     "id": "アニメ　その２/bg/おまつりどおり",
-     "name": "おまつりどおり",
-     "file": "files/cfbf8093a7632cca.jpg",
-     "thumb": "files/e52d97132ffdb1b2.jpg"
-    },
-    {
-     "id": "アニメ　その２/bg/もみじのにわ",
-     "name": "もみじのにわ",
-     "file": "files/be716e9a14fe8a4d.jpg",
-     "thumb": "files/8776da72b41c7d55.jpg"
-    },
-    {
-     "id": "アニメ　その２/bg/おまつりどおり-2",
-     "name": "おまつりどおり",
-     "file": "files/cfbf8093a7632cca.jpg",
-     "thumb": "files/e52d97132ffdb1b2.jpg"
     }
    ],
    "sets": [
