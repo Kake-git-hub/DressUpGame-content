@@ -3203,7 +3203,8 @@
        "w": 139,
        "h": 72
       }
-     }
+     },
+     "hidden": true
     },
     {
      "id": "アニメ　その２/くつ/リボンのバレエシューズ",
@@ -4283,33 +4284,44 @@
      "set": "アニメ　その２/セット/ゆめふわマーメイド"
     },
     {
-     "id": "アニメ　その２/くつ/デビルブーツ",
-     "name": "デビルブーツ",
+     "id": "アニメ　その２/くつ/てんしのはねパンプス",
+     "name": "てんしのはねパンプス",
      "category": "くつ",
      "image": {
-      "file": "files/042c821a14bd43cf.webp",
+      "file": "files/1ecf521cfc5717ef.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 546,
-       "y": 984,
-       "w": 138,
-       "h": 125
+       "x": 530,
+       "y": 986,
+       "w": 169,
+       "h": 127
       }
      },
-     "thumb": "files/524bc5a704c04a91.webp",
+     "thumb": "files/493a02d0c96d6133.webp",
      "hide": {
-      "file": "files/c25927bdd7ce02df.webp",
+      "file": "files/cf30e2568cf71e41.webp",
       "canvasW": 1024,
       "canvasH": 1024,
       "box": {
        "x": 443,
-       "y": 934,
+       "y": 937,
        "w": 140,
-       "h": 73
+       "h": 70
       }
      },
-     "set": "アニメ　その２/セット/こあくまデビル"
+     "under": {
+      "file": "files/843e2a86cb3eedc1.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 564,
+       "y": 1036,
+       "w": 101,
+       "h": 40
+      }
+     },
+     "set": "アニメ　その２/セット/エンジェルセット"
     },
     {
      "id": "アニメ　その２/ぼうし/花の冠",
@@ -4569,33 +4581,33 @@
      "set": "アニメ　その２/セット/こあくまデビル"
     },
     {
-     "id": "アニメ　その２/くつ/しのびブーツ",
-     "name": "しのびブーツ",
+     "id": "アニメ　その２/くつ/デビルブーツ",
+     "name": "デビルブーツ",
      "category": "くつ",
      "image": {
-      "file": "files/7d2dcaddb969b67f.webp",
+      "file": "files/042c821a14bd43cf.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 541,
-       "y": 802,
-       "w": 147,
-       "h": 307
+       "x": 546,
+       "y": 984,
+       "w": 138,
+       "h": 125
       }
      },
-     "thumb": "files/2b2b271b17f5e7b3.webp",
+     "thumb": "files/524bc5a704c04a91.webp",
      "hide": {
-      "file": "files/65e79bc7d3604131.webp",
+      "file": "files/c25927bdd7ce02df.webp",
       "canvasW": 1024,
       "canvasH": 1024,
       "box": {
-       "x": 442,
+       "x": 443,
        "y": 934,
-       "w": 141,
+       "w": 140,
        "h": 73
       }
      },
-     "set": "アニメ　その２/セット/かわいいくノいちセット"
+     "set": "アニメ　その２/セット/こあくまデビル"
     },
     {
      "id": "アニメ　その２/ぼうし/つのカチューシャ",
@@ -4687,22 +4699,33 @@
      "set": "アニメ　その２/セット/かわいいくノいちセット"
     },
     {
-     "id": "アニメ　その２/くつ/もこもこブーツ",
-     "name": "もこもこブーツ",
+     "id": "アニメ　その２/くつ/しのびブーツ",
+     "name": "しのびブーツ",
      "category": "くつ",
      "image": {
-      "file": "files/cb2741e88c6761d2.webp",
+      "file": "files/7d2dcaddb969b67f.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 541,
+       "y": 802,
+       "w": 147,
+       "h": 307
+      }
+     },
+     "thumb": "files/2b2b271b17f5e7b3.webp",
+     "hide": {
+      "file": "files/65e79bc7d3604131.webp",
       "canvasW": 1024,
       "canvasH": 1024,
       "box": {
-       "x": 415,
-       "y": 750,
-       "w": 198,
-       "h": 263
+       "x": 442,
+       "y": 934,
+       "w": 141,
+       "h": 73
       }
      },
-     "thumb": "files/7e782279a94384d5.webp",
-     "hidden": true
+     "set": "アニメ　その２/セット/かわいいくノいちセット"
     },
     {
      "id": "アニメ　その２/ぼうし/さくらはちまき",
@@ -4862,6 +4885,24 @@
       }
      },
      "thumb": "files/8da393b4acc702aa.webp",
+     "hidden": true
+    },
+    {
+     "id": "アニメ　その２/くつ/もこもこブーツ",
+     "name": "もこもこブーツ",
+     "category": "くつ",
+     "image": {
+      "file": "files/cb2741e88c6761d2.webp",
+      "canvasW": 1024,
+      "canvasH": 1024,
+      "box": {
+       "x": 415,
+       "y": 750,
+       "w": 198,
+       "h": 263
+      }
+     },
+     "thumb": "files/7e782279a94384d5.webp",
      "hidden": true
     }
    ],
