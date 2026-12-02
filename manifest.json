@@ -3333,8 +3333,7 @@
        "h": 686
       }
      },
-     "thumb": "files/df4bd22c716cd4c1.webp",
-     "hidden": true
+     "thumb": "files/df4bd22c716cd4c1.webp"
     },
     {
      "id": "アニメ　その２/ドレス/アリエル",
@@ -3369,8 +3368,7 @@
        "h": 614
       }
      },
-     "thumb": "files/aa0f8e4b2a2fa110.webp",
-     "hidden": true
+     "thumb": "files/aa0f8e4b2a2fa110.webp"
     },
     {
      "id": "アニメ　その２/ドレス/エルサ",
@@ -3405,8 +3403,7 @@
        "h": 709
       }
      },
-     "thumb": "files/a6b2c6df4b1f2833.webp",
-     "hidden": true
+     "thumb": "files/a6b2c6df4b1f2833.webp"
     },
     {
      "id": "アニメ　その２/ドレス/ベル",
@@ -3441,8 +3438,7 @@
        "h": 678
       }
      },
-     "thumb": "files/fa353dd4a3f53373.webp",
-     "hidden": true
+     "thumb": "files/fa353dd4a3f53373.webp"
     },
     {
      "id": "アニメ　その２/ドレス/シンデレラ",
@@ -3478,7 +3474,6 @@
       }
      },
      "thumb": "files/b3d5bf06fbcc2bda.webp",
-     "hidden": true,
      "set": "アニメ　その２/セット/シンデレラセット"
     },
     {
@@ -3710,8 +3705,7 @@
        "h": 713
       }
      },
-     "thumb": "files/0ca1e0ff515aedc0.webp",
-     "hidden": true
+     "thumb": "files/0ca1e0ff515aedc0.webp"
     },
     {
      "id": "アニメ　その２/ドレス/プリンセスドレス",
@@ -4989,6 +4983,18 @@
      "file": "files/490d3bf86d69f89c.jpg",
      "thumb": "files/d18f7f1eb4f53a65.jpg",
      "hidden": true
+    },
+    {
+     "id": "アニメ　その２/bg/おまつりどおり",
+     "name": "おまつりどおり",
+     "file": "files/cfbf8093a7632cca.jpg",
+     "thumb": "files/e52d97132ffdb1b2.jpg"
+    },
+    {
+     "id": "アニメ　その２/bg/もみじのにわ",
+     "name": "もみじのにわ",
+     "file": "files/be716e9a14fe8a4d.jpg",
+     "thumb": "files/8776da72b41c7d55.jpg"
     }
    ],
    "sets": [
