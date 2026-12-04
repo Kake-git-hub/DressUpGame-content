@@ -5437,17 +5437,17 @@
      "name": "しろいおうじてぶくろ",
      "category": "てぶくろ",
      "image": {
-      "file": "files/6cf4f414f2cad970.webp",
+      "file": "files/5d838f7f9f2f5abc.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 388,
-       "y": 351,
+       "y": 541,
        "w": 454,
-       "h": 313
+       "h": 123
       }
      },
-     "thumb": "files/4a296a58836b8864.webp",
+     "thumb": "files/1f72292f0cb1be9b.webp",
      "hide": {
       "file": "files/52ba948379628360.webp",
       "canvasW": 1024,
@@ -5886,6 +5886,190 @@
      },
      "thumb": "files/854c36b303ce3e47.webp",
      "set": "おとこのこ/セット/ナイトメアきしセット"
+    },
+    {
+     "id": "おとこのこ/かお/にっこりスマイル",
+     "name": "にっこりスマイル",
+     "category": "かお",
+     "image": {
+      "file": "files/04b15aefab4fb799.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 543,
+       "y": 123,
+       "w": 143,
+       "h": 154
+      }
+     },
+     "thumb": "files/e2a775721913bff1.webp",
+     "set": "おとこのこ/セット/ホームランスター"
+    },
+    {
+     "id": "おとこのこ/ヘアスタイル/さわやかショート",
+     "name": "さわやかショート",
+     "category": "ヘアスタイル",
+     "image": {
+      "file": "files/550ff62b1f57a591.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 519,
+       "y": 74,
+       "w": 194,
+       "h": 164
+      }
+     },
+     "thumb": "files/bf7dca35f6c01f5c.webp",
+     "back": {
+      "file": "files/f378094509855a13.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 518,
+       "y": 73,
+       "w": 197,
+       "h": 175
+      }
+     },
+     "backThumb": "files/41fa9742e1fb3f26.webp",
+     "set": "おとこのこ/セット/ホームランスター"
+    },
+    {
+     "id": "おとこのこ/くつ/ネイビースパイク",
+     "name": "ネイビースパイク",
+     "category": "くつ",
+     "image": {
+      "file": "files/6c19f30ffb9e8a19.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 540,
+       "y": 1015,
+       "w": 150,
+       "h": 96
+      }
+     },
+     "thumb": "files/c3d96a6c59ab1a05.webp",
+     "hide": {
+      "file": "files/51a8263d96b2b473.webp",
+      "canvasW": 1024,
+      "canvasH": 1024,
+      "box": {
+       "x": 469,
+       "y": 971,
+       "w": 88,
+       "h": 35
+      }
+     },
+     "set": "おとこのこ/セット/ホームランスター"
+    },
+    {
+     "id": "おとこのこ/アクセサリー/ヒーローグローブ",
+     "name": "ヒーローグローブ",
+     "category": "アクセサリー",
+     "image": {
+      "file": "files/4798ea1a405b285f.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 735,
+       "y": 542,
+       "w": 173,
+       "h": 213
+      }
+     },
+     "thumb": "files/ff40dbfe11c2774d.webp",
+     "set": "おとこのこ/セット/ホームランスター"
+    },
+    {
+     "id": "おとこのこ/ぼうし/スターキャップ",
+     "name": "スターキャップ",
+     "category": "ぼうし",
+     "image": {
+      "file": "files/77c0cd5e8f997922.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 552,
+       "y": 92,
+       "w": 126,
+       "h": 111
+      }
+     },
+     "thumb": "files/cc677a41aef6d7e1.webp",
+     "set": "おとこのこ/セット/ホームランスター"
+    },
+    {
+     "id": "おとこのこ/ソックス/ストライプソックス",
+     "name": "ストライプソックス",
+     "category": "ソックス",
+     "image": {
+      "file": "files/17ff2d89c5ff436f.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 533,
+       "y": 684,
+       "w": 163,
+       "h": 422
+      }
+     },
+     "thumb": "files/19291f656511900e.webp",
+     "set": "おとこのこ/セット/ホームランスター"
+    },
+    {
+     "id": "おとこのこ/トップス/ストライプシャツ",
+     "name": "ストライプシャツ",
+     "category": "トップス",
+     "image": {
+      "file": "files/017b9bb8fd722ae4.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 455,
+       "y": 289,
+       "w": 321,
+       "h": 412
+      }
+     },
+     "thumb": "files/0bdbe612028a028e.webp",
+     "set": "おとこのこ/セット/ホームランスター"
+    },
+    {
+     "id": "おとこのこ/ボトムス/スターパンツ",
+     "name": "スターパンツ",
+     "category": "ボトムス",
+     "image": {
+      "file": "files/876d4f7f6a24e784.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 505,
+       "y": 471,
+       "w": 219,
+       "h": 407
+      }
+     },
+     "thumb": "files/9b0918ac756db4ef.webp",
+     "set": "おとこのこ/セット/ホームランスター"
+    },
+    {
+     "id": "おとこのこ/アクセサリー/ぴかぴかバット",
+     "name": "ぴかぴかバット",
+     "category": "アクセサリー",
+     "image": {
+      "file": "files/ce7de458f1c989f8.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 167,
+       "y": 257,
+       "w": 319,
+       "h": 409
+      }
+     },
+     "thumb": "files/96fb0b5154666929.webp"
     }
    ],
    "backgrounds": [
@@ -5894,6 +6078,12 @@
      "name": "からくりやしきのひろま",
      "file": "files/490d3bf86d69f89c.jpg",
      "thumb": "files/d18f7f1eb4f53a65.jpg"
+    },
+    {
+     "id": "おとこのこ/bg/やきゅうじょうのグラウンド",
+     "name": "やきゅうじょうのグラウンド",
+     "file": "files/8163c1e5362e2f93.jpg",
+     "thumb": "files/319121dcccac370c.jpg"
     }
    ],
    "sets": [
@@ -5911,6 +6101,10 @@
      "layers": {
       "おとこのこ/アクセサリー/いばらのたいけん": 2
      }
+    },
+    {
+     "id": "おとこのこ/セット/ホームランスター",
+     "name": "ホームランスター"
     }
    ],
    "setsOrder": 11
