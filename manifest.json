@@ -5841,17 +5841,28 @@
      "name": "ナイトメアかぶと",
      "category": "かお",
      "image": {
-      "file": "files/3c942f16cbf5e986.webp",
+      "file": "files/b31c15e7638d0524.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 494,
-       "y": 33,
-       "w": 243,
-       "h": 305
+       "x": 515,
+       "y": 76,
+       "w": 197,
+       "h": 247
       }
      },
      "thumb": "files/854c36b303ce3e47.webp",
+     "hide": {
+      "file": "files/84891bba65515234.webp",
+      "canvasW": 1024,
+      "canvasH": 1024,
+      "box": {
+       "x": 438,
+       "y": 21,
+       "w": 148,
+       "h": 154
+      }
+     },
      "set": "おとこのこ/セット/ナイトメアきしセット"
     },
     {
