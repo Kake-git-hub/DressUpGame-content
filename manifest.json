@@ -2664,17 +2664,17 @@
      "name": "アイドルてぶくろ",
      "category": "てぶくろ",
      "image": {
-      "file": "files/ba5b3697c1d32752.webp",
+      "file": "files/71a1fee709ae610d.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 388,
-       "y": 444,
+       "y": 468,
        "w": 454,
-       "h": 219
+       "h": 195
       }
      },
-     "thumb": "files/13eca631505359fa.webp",
+     "thumb": "files/54e179aa998d3118.webp",
      "layer": 8,
      "hide": {
       "file": "files/6fd41c65cc0fbf23.webp",
@@ -2693,17 +2693,17 @@
      "name": "むらさきのロンググローブ",
      "category": "てぶくろ",
      "image": {
-      "file": "files/91267a10757dd184.webp",
+      "file": "files/bdf820f07c9f5710.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 388,
-       "y": 414,
+       "y": 482,
        "w": 454,
-       "h": 249
+       "h": 181
       }
      },
-     "thumb": "files/af9c2ce41ffe8c84.webp",
+     "thumb": "files/f1f0df393327cb04.webp",
      "hide": {
       "file": "files/6fd41c65cc0fbf23.webp",
       "canvasW": 1024,
@@ -3031,17 +3031,17 @@
      "name": "ゆめのネックレス",
      "category": "アクセサリー",
      "image": {
-      "file": "files/b3a49acac1c0757f.webp",
+      "file": "files/28fa10cb8e2f02f7.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 567,
-       "y": 273,
+       "y": 282,
        "w": 96,
-       "h": 129
+       "h": 120
       }
      },
-     "thumb": "files/5027dcd1673b4d41.webp",
+     "thumb": "files/25212fa9cf179937.webp",
      "set": "アニメ　その２/セット/ゆめふわマーメイド"
     },
     {
@@ -3102,17 +3102,17 @@
      "name": "あかいミトン",
      "category": "てぶくろ",
      "image": {
-      "file": "files/62509daa2b043b38.webp",
+      "file": "files/a8b63da5230232d7.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 389,
-       "y": 415,
+       "y": 545,
        "w": 452,
-       "h": 253
+       "h": 123
       }
      },
-     "thumb": "files/262a0fbf25109522.webp",
+     "thumb": "files/b4eb711d5295ebcf.webp",
      "hide": {
       "file": "files/6fd41c65cc0fbf23.webp",
       "canvasW": 1024,
@@ -4422,17 +4422,17 @@
      "name": "ふわふわうみてぶくろ",
      "category": "てぶくろ",
      "image": {
-      "file": "files/e4806c045291990b.webp",
+      "file": "files/85131532aa0faefd.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 387,
-       "y": 447,
+       "y": 519,
        "w": 455,
-       "h": 216
+       "h": 144
       }
      },
-     "thumb": "files/19d89f6f28614102.webp",
+     "thumb": "files/41cddbc8539fa60c.webp",
      "layer": 5,
      "hide": {
       "file": "files/6fd41c65cc0fbf23.webp",
@@ -4499,17 +4499,17 @@
      "name": "こあくまてぶくろ",
      "category": "てぶくろ",
      "image": {
-      "file": "files/c4a2bf9482d5973c.webp",
+      "file": "files/b379bd6505a8f70c.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 388,
-       "y": 416,
+       "y": 516,
        "w": 454,
-       "h": 247
+       "h": 147
       }
      },
-     "thumb": "files/2b728fd0280034b1.webp",
+     "thumb": "files/3b3e36deb064da3f.webp",
      "layer": 6,
      "hide": {
       "file": "files/6fd41c65cc0fbf23.webp",
@@ -4650,17 +4650,17 @@
      "name": "かいがらビキニ",
      "category": "インナー",
      "image": {
-      "file": "files/0ce72ed33e404a68.webp",
+      "file": "files/4c74d1a1242c88f3.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 528,
        "y": 282,
        "w": 174,
-       "h": 177
+       "h": 172
       }
      },
-     "thumb": "files/12c5920f0ddbf663.webp"
+     "thumb": "files/11bff1cb901c27a7.webp"
     },
     {
      "id": "アニメ　その２/トップス/さくらしのびうわぎ",
@@ -4703,17 +4703,17 @@
      "name": "しのびブーツ",
      "category": "くつ",
      "image": {
-      "file": "files/7d2dcaddb969b67f.webp",
+      "file": "files/312eb85e16518007.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 541,
-       "y": 802,
+       "y": 851,
        "w": 147,
-       "h": 307
+       "h": 258
       }
      },
-     "thumb": "files/2b2b271b17f5e7b3.webp",
+     "thumb": "files/45a837681e0a79d3.webp",
      "hide": {
       "file": "files/65e79bc7d3604131.webp",
       "canvasW": 1024,
@@ -4779,17 +4779,17 @@
      "name": "しろいレースのてぶくろ",
      "category": "てぶくろ",
      "image": {
-      "file": "files/1171512948f13755.webp",
+      "file": "files/7ef8290b62781a7f.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
        "x": 387,
-       "y": 304,
+       "y": 388,
        "w": 455,
-       "h": 383
+       "h": 275
       }
      },
-     "thumb": "files/0c61543d7391aa93.webp",
+     "thumb": "files/f789b1f8ffbf85a0.webp",
      "layer": 3,
      "hide": {
       "file": "files/6fd41c65cc0fbf23.webp",
@@ -5269,38 +5269,40 @@
      "backThumb": "files/f137840eeb70ac8e.webp"
     },
     {
-     "id": "おとこのこ/トップス/ほしのTシャツ",
-     "name": "ほしのTシャツ",
+     "id": "おとこのこ/トップス/おうじさまジャケット",
+     "name": "おうじさまジャケット",
      "category": "トップス",
      "image": {
-      "file": "files/dfea93ad85b8a2dc.webp",
+      "file": "files/aa4578a7ed784a2d.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 474,
-       "y": 294,
-       "w": 279,
-       "h": 353
+       "x": 431,
+       "y": 266,
+       "w": 369,
+       "h": 390
       }
      },
-     "thumb": "files/3b11a4a329cd3171.webp"
+     "thumb": "files/e296b817a638f4bf.webp",
+     "set": "おとこのこ/セット/はくばのおうじさま"
     },
     {
-     "id": "おとこのこ/トップス/きいろのパーカー",
-     "name": "きいろのパーカー",
-     "category": "トップス",
+     "id": "おとこのこ/ボトムス/しろいおうじパンツ",
+     "name": "しろいおうじパンツ",
+     "category": "ボトムス",
      "image": {
-      "file": "files/c27cfb8f41b550c0.webp",
+      "file": "files/1aa44f7de00989ca.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 419,
-       "y": 206,
-       "w": 391,
-       "h": 441
+       "x": 520,
+       "y": 509,
+       "w": 189,
+       "h": 466
       }
      },
-     "thumb": "files/a69bf1ca598b605e.webp"
+     "thumb": "files/a895155036de74ec.webp",
+     "set": "おとこのこ/セット/はくばのおうじさま"
     },
     {
      "id": "おとこのこ/ボトムス/デニムのハーフパンツ",
@@ -5320,21 +5322,33 @@
      "thumb": "files/52960f4ba8329a7d.webp"
     },
     {
-     "id": "おとこのこ/ボトムス/カーキのながズボン",
-     "name": "カーキのながズボン",
-     "category": "ボトムス",
+     "id": "おとこのこ/くつ/ロイヤルブーツ",
+     "name": "ロイヤルブーツ",
+     "category": "くつ",
      "image": {
-      "file": "files/f3ca3d3c46b69189.webp",
+      "file": "files/958e341c3d3fd9e9.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 511,
-       "y": 509,
-       "w": 208,
-       "h": 540
+       "x": 534,
+       "y": 834,
+       "w": 161,
+       "h": 275
       }
      },
-     "thumb": "files/c76b6f37881e82a8.webp"
+     "thumb": "files/4cab397dee2dc597.webp",
+     "hide": {
+      "file": "files/e37e14f9a2b1f5d9.webp",
+      "canvasW": 1024,
+      "canvasH": 1024,
+      "box": {
+       "x": 443,
+       "y": 933,
+       "w": 140,
+       "h": 73
+      }
+     },
+     "set": "おとこのこ/セット/はくばのおうじさま"
     },
     {
      "id": "おとこのこ/くつ/あかいスニーカー",
@@ -5361,45 +5375,6 @@
        "y": 943,
        "w": 141,
        "h": 64
-      }
-     }
-    },
-    {
-     "id": "おとこのこ/くつ/ちゃいろのブーツ",
-     "name": "ちゃいろのブーツ",
-     "category": "くつ",
-     "image": {
-      "file": "files/2e8694d830f11e69.webp",
-      "canvasW": 1228,
-      "canvasH": 1228,
-      "box": {
-       "x": 546,
-       "y": 995,
-       "w": 137,
-       "h": 116
-      }
-     },
-     "thumb": "files/fc9db2d2593f6584.webp",
-     "hide": {
-      "file": "files/624ba1f11ce6ad49.webp",
-      "canvasW": 1024,
-      "canvasH": 1024,
-      "box": {
-       "x": 442,
-       "y": 933,
-       "w": 141,
-       "h": 74
-      }
-     },
-     "under": {
-      "file": "files/e46e1cf9ff9016bf.webp",
-      "canvasW": 1228,
-      "canvasH": 1228,
-      "box": {
-       "x": 549,
-       "y": 1055,
-       "w": 14,
-       "h": 37
       }
      }
     },
@@ -5480,51 +5455,60 @@
      "set": "おとこのこ/セット/はくばのおうじさま"
     },
     {
-     "id": "おとこのこ/トップス/おうじさまジャケット",
-     "name": "おうじさまジャケット",
+     "id": "おとこのこ/トップス/ほしのTシャツ",
+     "name": "ほしのTシャツ",
      "category": "トップス",
      "image": {
-      "file": "files/aa4578a7ed784a2d.webp",
+      "file": "files/dfea93ad85b8a2dc.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 431,
-       "y": 266,
-       "w": 369,
-       "h": 390
+       "x": 474,
+       "y": 294,
+       "w": 279,
+       "h": 353
       }
      },
-     "thumb": "files/e296b817a638f4bf.webp",
-     "set": "おとこのこ/セット/はくばのおうじさま"
+     "thumb": "files/3b11a4a329cd3171.webp"
     },
     {
-     "id": "おとこのこ/くつ/ロイヤルブーツ",
-     "name": "ロイヤルブーツ",
+     "id": "おとこのこ/くつ/ちゃいろのブーツ",
+     "name": "ちゃいろのブーツ",
      "category": "くつ",
      "image": {
-      "file": "files/958e341c3d3fd9e9.webp",
+      "file": "files/2e8694d830f11e69.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 534,
-       "y": 834,
-       "w": 161,
-       "h": 275
+       "x": 546,
+       "y": 995,
+       "w": 137,
+       "h": 116
       }
      },
-     "thumb": "files/4cab397dee2dc597.webp",
+     "thumb": "files/fc9db2d2593f6584.webp",
      "hide": {
-      "file": "files/e37e14f9a2b1f5d9.webp",
+      "file": "files/624ba1f11ce6ad49.webp",
       "canvasW": 1024,
       "canvasH": 1024,
       "box": {
-       "x": 443,
+       "x": 442,
        "y": 933,
-       "w": 140,
-       "h": 73
+       "w": 141,
+       "h": 74
       }
      },
-     "set": "おとこのこ/セット/はくばのおうじさま"
+     "under": {
+      "file": "files/e46e1cf9ff9016bf.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 549,
+       "y": 1055,
+       "w": 14,
+       "h": 37
+      }
+     }
     },
     {
      "id": "おとこのこ/アクセサリー/おうじさまマント",
@@ -5575,22 +5559,21 @@
      "set": "おとこのこ/セット/はくばのおうじさま"
     },
     {
-     "id": "おとこのこ/ボトムス/しろいおうじパンツ",
-     "name": "しろいおうじパンツ",
+     "id": "おとこのこ/ボトムス/カーキのながズボン",
+     "name": "カーキのながズボン",
      "category": "ボトムス",
      "image": {
-      "file": "files/1aa44f7de00989ca.webp",
+      "file": "files/f3ca3d3c46b69189.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 520,
+       "x": 511,
        "y": 509,
-       "w": 189,
-       "h": 466
+       "w": 208,
+       "h": 540
       }
      },
-     "thumb": "files/a895155036de74ec.webp",
-     "set": "おとこのこ/セット/はくばのおうじさま"
+     "thumb": "files/c76b6f37881e82a8.webp"
     },
     {
      "id": "おとこのこ/ぼうし/きらきらおうかん",
@@ -5615,14 +5598,14 @@
      "name": "ひかりのつるぎ",
      "category": "アクセサリー",
      "image": {
-      "file": "files/52726def5200f798.webp",
+      "file": "files/9613370b82c1f544.webp",
       "canvasW": 1228,
       "canvasH": 1228,
       "box": {
-       "x": 361,
-       "y": 190,
-       "w": 127,
-       "h": 492
+       "x": 117,
+       "y": 344,
+       "w": 362,
+       "h": 311
       }
      },
      "thumb": "files/f8c0d14da90b9eae.webp"
@@ -6069,7 +6052,8 @@
        "h": 409
       }
      },
-     "thumb": "files/96fb0b5154666929.webp"
+     "thumb": "files/96fb0b5154666929.webp",
+     "set": "おとこのこ/セット/ホームランスター"
     }
    ],
    "backgrounds": [
@@ -6104,7 +6088,11 @@
     },
     {
      "id": "おとこのこ/セット/ホームランスター",
-     "name": "ホームランスター"
+     "name": "ホームランスター",
+     "layers": {
+      "おとこのこ/ヘアスタイル/さわやかショート": 8,
+      "おとこのこ/ボトムス/スターパンツ": 5
+     }
     }
    ],
    "setsOrder": 11
