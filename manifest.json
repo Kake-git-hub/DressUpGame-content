@@ -4904,6 +4904,23 @@
      },
      "thumb": "files/7e782279a94384d5.webp",
      "hidden": true
+    },
+    {
+     "id": "アニメ　その２/ドレス/メカニックスーツ",
+     "name": "メカニックスーツ",
+     "category": "ドレス",
+     "image": {
+      "file": "files/9f47b029d244a285.webp",
+      "canvasW": 1228,
+      "canvasH": 1228,
+      "box": {
+       "x": 242,
+       "y": 264,
+       "w": 745,
+       "h": 802
+      }
+     },
+     "thumb": "files/869fe979b6821135.webp"
     }
    ],
    "backgrounds": [
